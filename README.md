@@ -128,13 +128,6 @@ logger.info({ userId: 42 }, 'User logged in');
 const middleware = createLogger.httpLogger(logger);
 ```
 
-## Development
-
-Run the test suite from a checkout:
-
-```sh
-npm test
-```
 
 ## License
 
