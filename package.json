@@ -1,0 +1,13 @@
+{
+  "name": "logixo",
+  "version": "1.0.0",
+  "description": "A small, zero-dependency JSON logger for Node.js",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["logger", "logging", "json"],
+  "author": "Abdul Kalam",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
